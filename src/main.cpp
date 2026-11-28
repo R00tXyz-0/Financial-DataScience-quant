@@ -1,5 +1,6 @@
 #include "../include/DataLoader.hpp"
 #include "../include/Returns.hpp"
+#include "../include/MeanRe.hpp"
 #include <iostream>
 #include <vector>
 
@@ -15,4 +16,7 @@ int main(){
     cout << "Simple Returns : " << simplr[0] <<"\n";
     cout << "Log Returns : " << logr[0] <<"\n";
 
+    double Mean = MeanReturns(logr);
+    cout << "the Mean is :" << Mean << "\n";
+ 
 }

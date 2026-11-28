@@ -11,7 +11,7 @@ vector<double> SimpleReturns(const vector<double> &prices){
     for (size_t i = 1; i < prices.size(); i++) {
         if (prices[i - 1] <= 0) throw invalid_argument("Prices must be Positifs");
 
-        double daily_return = (prices[i] - prices[i - 1] / prices[i - 1]) * 100;
+        double daily_return = (prices[i] - prices[i - 1]) / prices[i - 1] * 100;
         returns.push_back(daily_return);
     }
 
