@@ -6,6 +6,8 @@
 using namespace std;
 
 vector<double> loadClosePrice(const string &Filename);
+vector<double> SimpleReturns(const vector<double> &prices);
+vector<double> LogReturns(const vector<double> &prices);
 
 #endif
 
