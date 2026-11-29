@@ -2,6 +2,7 @@
 #include "../include/Returns.hpp"
 #include "../include/MeanRe.hpp"
 #include "../include/StandardDeviation.hpp"
+#include "../include/Generate.hpp"
 #include <iostream>
 #include <vector>
 
@@ -22,5 +23,7 @@ int main(){
 
     double SD = StandarDeviation(logr);
     cout << "the volatility is : " << SD <<"\n";
+
+    double generator = GenerateReturns(Mean, SD);
  
 }
