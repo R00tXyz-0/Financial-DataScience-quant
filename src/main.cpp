@@ -1,6 +1,7 @@
 #include "../include/DataLoader.hpp"
 #include "../include/Returns.hpp"
 #include "../include/MeanRe.hpp"
+#include "../include/StandardDeviation.hpp"
 #include <iostream>
 #include <vector>
 
@@ -18,5 +19,8 @@ int main(){
 
     double Mean = MeanReturns(logr);
     cout << "the Mean is :" << Mean << "\n";
+
+    double SD = StandarDeviation(logr);
+    cout << "the volatility is : " << SD <<"\n";
  
 }
